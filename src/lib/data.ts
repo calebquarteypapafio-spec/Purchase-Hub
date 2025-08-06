@@ -69,7 +69,7 @@ let products: Product[] = [
     description: 'A timeless denim jacket that adds a cool, casual layer to any outfit. Made from durable denim with a slightly worn-in look.',
     price: 110.00,
     category: 'Apparel',
-    image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1974&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?q=80&w=2098&auto=format&fit=crop',
     seller: 'Urban Threads',
     keyFeatures: 'Durable cotton denim, Classic styling, Metal button closure'
   },
