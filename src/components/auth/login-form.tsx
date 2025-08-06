@@ -26,7 +26,7 @@ export default function LoginForm() {
 
     if (result.success) {
         toast({ title: "Login Successful", description: "Welcome back!" });
-        router.push('/dashboard');
+        router.push('/');
     } else {
         setError(result.message || "An unknown error occurred.");
     }

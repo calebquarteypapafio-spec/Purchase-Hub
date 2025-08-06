@@ -28,7 +28,7 @@ export default function RegisterForm() {
 
     if (result.success) {
         toast({ title: "Account Created", description: "You have been successfully registered." });
-        router.push('/dashboard');
+        router.push('/');
     } else {
         setError(result.message || "An unknown error occurred.");
     }
