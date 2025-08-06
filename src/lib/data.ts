@@ -119,6 +119,36 @@ let products: Product[] = [
     seller: 'ViewMagic',
     keyFeatures: '1080p resolution, Built-in speakers, 150-inch display',
   },
+  {
+    id: '12',
+    name: 'Minimalist Wristwatch',
+    description: 'A sleek and modern wristwatch with a minimalist face and a comfortable silicone strap. Water-resistant and perfect for everyday wear.',
+    price: 75.00,
+    category: 'Accessories',
+    image: 'https://placehold.co/611/411.png',
+    seller: 'Modern Time',
+    keyFeatures: 'Minimalist design, Silicone strap, Water-resistant',
+  },
+  {
+    id: '13',
+    name: 'Canvas Tote Bag',
+    description: 'A durable and stylish canvas tote bag, perfect for carrying your daily essentials. Features a spacious main compartment and an internal pocket for smaller items.',
+    price: 35.00,
+    category: 'Accessories',
+    image: 'https://placehold.co/612/412.png',
+    seller: 'Urban Carry',
+    keyFeatures: 'Durable canvas, Spacious interior, Internal pocket',
+  },
+  {
+    id: '14',
+    name: 'Silk Scarf',
+    description: 'A luxurious and elegant silk scarf, featuring a vibrant, artistic print. Can be worn in multiple ways to accessorize any outfit.',
+    price: 55.00,
+    category: 'Accessories',
+    image: 'https://placehold.co/613/413.png',
+    seller: 'ElegantWear',
+    keyFeatures: '100% pure silk, Vibrant print, Versatile styling',
+  },
 ];
 
 // READ all
