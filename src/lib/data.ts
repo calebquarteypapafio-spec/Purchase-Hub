@@ -58,7 +58,7 @@ let products: Product[] = [
       "A high-carbon stainless steel blade makes this chef knife incredibly sharp and durable. The ergonomic handle provides a comfortable and secure grip, making it a perfect tool for any kitchen enthusiast.",
     price: 75.0,
     category: 'Kitchen',
-    image: 'https://images.unsplash.com/photo-1614208695029-a1a7b4923762?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1614208695029-a1a7b4223762?q=80&w=2070&auto=format&fit=crop',
     seller: 'KitchenPro',
     keyFeatures: 'High-carbon steel, Ergonomic handle, Ultra-sharp',
   },
