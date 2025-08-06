@@ -29,7 +29,7 @@ export default function ProductDetailPage({
                     width={800}
                     height={800}
                     className="aspect-square w-full object-cover"
-                    data-ai-hint={`${product.category} ${product.name.split(' ').slice(0,1).join(' ')}`}
+                    data-ai-hint={`${product.category.toLowerCase()} ${product.name.split(' ')[0].toLowerCase()}`}
                 />
             </Card>
         </div>

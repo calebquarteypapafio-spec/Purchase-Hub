@@ -27,7 +27,7 @@ export function ProductCard({ product }: ProductCardProps) {
             width={600}
             height={400}
             className="aspect-[3/2] w-full object-cover"
-            data-ai-hint={`${product.category} ${product.name.split(' ').slice(0,1).join(' ')}`}
+            data-ai-hint={`${product.category.toLowerCase()} ${product.name.split(' ')[0].toLowerCase()}`}
           />
         </Link>
       </CardHeader>
