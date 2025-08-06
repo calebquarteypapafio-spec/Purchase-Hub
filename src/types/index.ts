@@ -1,0 +1,18 @@
+export type Product = {
+  id: string;
+  name: string;
+  description: string;
+  price: number;
+  category: string;
+  image: string;
+  seller: string;
+  keyFeatures: string;
+};
+
+export type Activity = {
+  id: string;
+  productName: string;
+  user: string;
+  status: 'shipped' | 'delivered' | 'processing' | 'cancelled';
+  timestamp: string;
+};
