@@ -1,3 +1,4 @@
+
 "use client";
 
 import { getProductById } from '@/lib/data';
@@ -5,7 +6,7 @@ import { notFound } from 'next/navigation';
 import Image from 'next/image';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { ShoppingCart } from 'lucide-react';
+import { ShoppingCart, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { useCart } from '@/context/cart-context';
@@ -86,7 +87,10 @@ export default function ProductDetailPage({
               Add to Cart
             </Button>
             <Button size="lg" variant="outline" className="flex-1" asChild>
-                <Link href="/">Continue Shopping</Link>
+                <Link href="/">
+                  <ArrowLeft className="mr-2 h-5 w-5" />
+                  Back to Home
+                </Link>
             </Button>
           </div>
         </div>
