@@ -10,16 +10,16 @@ import type { Product } from '@/types';
 let products: Product[] = [
   // Home Goods
   {
-    id: '41',
-    name: 'Geometric Throw Pillow',
-    description: 'A stylish geometric-patterned throw pillow to add a modern accent to your sofa or bed. Made from a soft and durable cotton-linen blend.',
-    price: 35.00,
+    id: '1',
+    name: 'Modern Ceramic Vase',
+    description: 'A stunning ceramic vase with a minimalist design, perfect for any modern home. Its sleek and elegant form complements any floral arrangement.',
+    price: 45.00,
     category: 'Home Goods',
-    image: 'https://images.unsplash.com/photo-1617462243993-9154a3a22554?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1578997982294-25a6c1a35564?q=80&w=2070&auto=format&fit=crop',
     seller: 'CasaDecor',
-    keyFeatures: 'Cotton-linen blend, Zipper closure, Hypoallergenic fill'
+    keyFeatures: 'Minimalist design, High-quality ceramic, Matte finish'
   },
-   {
+  {
     id: '15',
     name: 'Scented Soy Candle',
     description: 'A hand-poured soy candle with a calming lavender and vanilla scent. Long-lasting burn time and comes in a stylish amber glass jar.',
@@ -31,16 +31,6 @@ let products: Product[] = [
   },
   // Apparel
   {
-    id: '43',
-    name: 'Cashmere Blend Sweater',
-    description: 'A luxuriously soft cashmere blend sweater that provides warmth without the bulk. A timeless piece for any wardrobe.',
-    price: 180.00,
-    category: 'Apparel',
-    image: 'https://images.unsplash.com/photo-1616258417208-e02425b5d1e0?q=80&w=1964&auto=format&fit=crop',
-    seller: 'Urban Threads',
-    keyFeatures: 'Cashmere & merino wool, Crew neck, Ribbed cuffs & hem'
-  },
-  {
     id: '2',
     name: 'Linen Blend Jumpsuit',
     description:
@@ -51,17 +41,17 @@ let products: Product[] = [
     seller: 'Urban Threads',
     keyFeatures: 'Breathable linen blend, Adjustable waist tie, Relaxed fit',
   },
-  // Electronics
   {
-    id: '45',
-    name: 'Mechanical Keyboard',
-    description: 'Experience a superior typing feel with this mechanical keyboard. Features tactile switches, customizable RGB backlighting, and a durable aluminum frame.',
-    price: 160.00,
-    category: 'Electronics',
-    image: 'https://images.unsplash.com/photo-1618384887924-3366c6c72160?q=80&w=2070&auto=format&fit=crop',
-    seller: 'Timeless Tech',
-    keyFeatures: 'Tactile mechanical switches, RGB backlighting, Aluminum frame'
+    id: '10',
+    name: 'Classic Denim Jacket',
+    description: 'A timeless denim jacket that adds a touch of cool to any outfit. Made from durable, high-quality cotton, it features a classic fit and button-front closure.',
+    price: 110.0,
+    category: 'Apparel',
+    image: 'https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?q=80&w=2128&auto=format&fit=crop',
+    seller: 'Urban Threads',
+    keyFeatures: '100% cotton, Classic fit, Branded metal buttons'
   },
+  // Electronics
   {
     id: '3',
     name: 'Portable Bluetooth Speaker',
@@ -73,16 +63,26 @@ let products: Product[] = [
     seller: 'SoundWave',
     keyFeatures: '12-hour battery, IPX7 water-resistant, Compact design',
   },
+  {
+    id: '11',
+    name: 'Wireless Charging Pad',
+    description: 'Declutter your space with this sleek wireless charging pad. Compatible with all Qi-enabled devices, it offers fast and efficient charging without the cables.',
+    price: 49.99,
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1545361367-3202170c1a9b?q=80&w=2060&auto=format&fit=crop',
+    seller: 'Timeless Tech',
+    keyFeatures: 'Qi-compatible, Fast charging, Anti-slip surface'
+  },
   // Furniture
   {
-    id: '47',
-    name: 'Floating Wall Shelves',
-    description: 'A set of two minimalist floating wall shelves to display your favorite decor items. Made from solid wood with a modern, clean look.',
-    price: 65.00,
+    id: '4',
+    name: 'Mid-Century Modern Armchair',
+    description: 'Add a touch of retro style to your living room with this comfortable and stylish mid-century modern armchair. Upholstered in a durable fabric with solid wood legs.',
+    price: 350.0,
     category: 'Furniture',
-    image: 'https://images.unsplash.com/photo-1542128962-9d5ec7f48827?q=80&w=1964&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=1974&auto=format&fit=crop',
     seller: 'Oak & Co.',
-    keyFeatures: 'Set of 2, Solid pine wood, Includes mounting hardware'
+    keyFeatures: 'Solid wood frame, High-density foam, Durable fabric'
   },
   {
     id: '7',
@@ -91,20 +91,21 @@ let products: Product[] = [
       'Upgrade your workspace with this ergonomic office chair designed for maximum comfort and support. Features adjustable lumbar support, armrests, and a breathable mesh back.',
     price: 250.0,
     category: 'Furniture',
-    image: 'https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=1974&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1580480055273-228ff5388ef8?q=80&w=1974&auto=format&fit=crop',
     seller: 'WorkSpace Solutions',
     keyFeatures: 'Adjustable lumbar support, Breathable mesh, Smooth-rolling casters',
   },
   // Food & Drink
   {
-    id: '49',
-    name: 'Infused Olive Oil Set',
-    description: 'A set of three gourmet olive oils infused with garlic, basil, and chili. Perfect for drizzling, dipping, and cooking.',
-    price: 40.00,
+    id: '5',
+    name: 'Artisanal Chocolate Bar Set',
+    description:
+      'Indulge in this set of three handcrafted artisanal chocolate bars. Made with ethically sourced cacao and unique flavor combinations for a truly decadent experience.',
+    price: 28.5,
     category: 'Food & Drink',
-    image: 'https://images.unsplash.com/photo-1645044671447-2338fbb2f8a8?q=80&w=1974&auto=format&fit=crop',
-    seller: 'The Daily Grind',
-    keyFeatures: 'Extra virgin olive oil, Set of 3 flavors, Cold-pressed'
+    image: 'https://images.unsplash.com/photo-1558502319-a9c69e2b4f65?q=80&w=2070&auto=format&fit=crop',
+    seller: 'Cocoa Crafters',
+    keyFeatures: 'Set of 3 bars, Fair-trade cacao, Unique flavors',
   },
   {
     id: '8',
@@ -119,14 +120,14 @@ let products: Product[] = [
   },
   // Accessories
   {
-    id: '51',
-    name: 'Sterling Silver Necklace',
-    description: 'A delicate and minimalist sterling silver necklace with a small pendant. A timeless piece for everyday wear.',
-    price: 90.00,
+    id: '6',
+    name: 'Handcrafted Leather Tote Bag',
+    description: 'A beautifully crafted leather tote bag that combines style and functionality. Spacious enough for your daily essentials, with a timeless design that never goes out of fashion.',
+    price: 220.0,
     category: 'Accessories',
-    image: 'https://images.unsplash.com/photo-1611652033959-8a52dc085d47?q=80&w=1974&auto=format&fit=crop',
-    seller: 'Elegance Defined',
-    keyFeatures: '.925 sterling silver, 18-inch chain, Minimalist design'
+    image: 'https://images.unsplash.com/photo-1594223274512-ad4803739b7c?q=80&w=1957&auto=format&fit=crop',
+    seller: 'Artisan Leather',
+    keyFeatures: 'Full-grain leather, Interior pockets, Magnetic closure'
   },
    {
     id: '13',
@@ -181,5 +182,3 @@ export const deleteProduct = (id: string) => {
   }
   return { success: false, message: "Product not found." };
 };
-
-    
