@@ -138,38 +138,6 @@ let products: Product[] = [
     seller: 'Literary Finds',
     keyFeatures: 'Paperback, Diverse genres, Critically acclaimed'
   },
-  // Art
-  {
-    id: '5',
-    name: 'Abstract Canvas Print',
-    description:
-      "Add a splash of color and modern art to your walls with this vibrant abstract canvas print. The high-quality print captures the original artwork's texture and dynamism.",
-    price: 130.0,
-    category: 'Art',
-    image: 'https://images.unsplash.com/photo-1552591322-a9f8dd5477a3?q=80&w=1964&auto=format&fit=crop',
-    seller: 'Modern Art Co.',
-    keyFeatures: 'Museum-quality canvas, Fade-resistant inks, Ready to hang',
-  },
-  {
-    id: '21',
-    name: 'Botanical Illustration Set',
-    description: 'A set of three beautiful botanical illustrations, perfect for creating a gallery wall. Printed on high-quality archival paper.',
-    price: 75.00,
-    category: 'Art',
-    image: 'https://images.unsplash.com/photo-1533038590840-1cde6e668a91?q=80&w=1974&auto=format&fit=crop',
-    seller: 'Nature Prints',
-    keyFeatures: 'Set of 3 prints, Archival quality, Vintage style'
-  },
-  {
-    id: '22',
-    name: 'Cityscape Linocut Print',
-    description: 'A striking hand-carved and hand-printed linocut of a city skyline. Each print is a unique piece of art, signed by the artist.',
-    price: 60.00,
-    category: 'Art',
-    image: 'https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?q=80&w=1974&auto=format&fit=crop',
-    seller: 'Urban Impressions',
-    keyFeatures: 'Original linocut, Limited edition, Signed by artist'
-  },
   // Stationery
   {
     id: '6',
