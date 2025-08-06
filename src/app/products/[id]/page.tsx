@@ -42,7 +42,7 @@ export default function ProductDetailPage({
             <p className="text-muted-foreground">Sold by {product.seller}</p>
           </div>
           
-          <p className="text-3xl font-semibold">${product.price.toFixed(2)}</p>
+          <p className="text-3xl font-semibold">GH₵{product.price.toFixed(2)}</p>
           
           <Card>
             <CardContent className="p-6">

@@ -75,7 +75,7 @@ export default function DashboardPage() {
                   <Badge variant="outline">{product.category}</Badge>
                 </TableCell>
                 <TableCell className="hidden md:table-cell">
-                  ${product.price.toFixed(2)}
+                  GH₵{product.price.toFixed(2)}
                 </TableCell>
                 <TableCell>
                   <DropdownMenu>
