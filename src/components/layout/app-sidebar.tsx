@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Home, Package, Package2, ShoppingCart, Users } from 'lucide-react';
+import { Home, Package, ShoppingBag, ShoppingCart, Users } from 'lucide-react';
 
 import {
   Sidebar,
@@ -23,7 +23,7 @@ export default function AppSidebar({ isMobile = false }: AppSidebarProps) {
     <>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-          <Package2 className="h-6 w-6" />
+          <ShoppingBag className="h-6 w-6" />
           <span className="text-lg font-headline font-semibold">
             Purchase Hub
           </span>
