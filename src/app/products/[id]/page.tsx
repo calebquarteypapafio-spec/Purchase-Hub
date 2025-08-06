@@ -1,3 +1,5 @@
+"use client";
+
 import { getProductById } from '@/lib/data';
 import { notFound } from 'next/navigation';
 import Image from 'next/image';
@@ -6,6 +8,8 @@ import { Button } from '@/components/ui/button';
 import { ShoppingCart } from 'lucide-react';
 import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
+import { useCart } from '@/context/cart-context';
+import { useToast } from '@/hooks/use-toast';
 
 export default function ProductDetailPage({
   params,
@@ -13,9 +17,19 @@ export default function ProductDetailPage({
   params: { id: string };
 }) {
   const product = getProductById(params.id);
+  const { addToCart } = useCart();
+  const { toast } = useToast();
 
   if (!product) {
     notFound();
+  }
+  
+  const handleAddToCart = () => {
+    addToCart(product);
+    toast({
+        title: "Added to Cart",
+        description: `"${product.name}" has been added to your cart.`,
+    })
   }
 
   return (
@@ -65,7 +79,7 @@ export default function ProductDetailPage({
           </Card>
 
           <div className="flex gap-4">
-            <Button size="lg" className="flex-1">
+            <Button size="lg" className="flex-1" onClick={handleAddToCart}>
               <ShoppingCart className="mr-2 h-5 w-5" />
               Add to Cart
             </Button>

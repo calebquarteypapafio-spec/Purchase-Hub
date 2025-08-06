@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { CircleUser, Menu, Package2, Search } from 'lucide-react';
+import { CircleUser, Menu, ShoppingCart } from 'lucide-react';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -10,12 +10,16 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { Input } from '@/components/ui/input';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import AppSidebar from './app-sidebar';
+import { useCart } from '@/context/cart-context';
+import { Badge } from '../ui/badge';
 
 export default function Header() {
+  const { cartItems } = useCart();
+  const itemCount = cartItems.reduce((acc, item) => acc + item.quantity, 0);
+
   return (
     <header className="flex h-16 items-center gap-4 border-b bg-background px-4 md:px-6">
       <div className="hidden md:flex">
@@ -36,6 +40,23 @@ export default function Header() {
       <div className="flex w-full items-center gap-4 md:ml-auto md:gap-2 lg:gap-4">
         <div className="ml-auto flex-1 sm:flex-initial">
           <h1 className="text-xl font-headline font-semibold">Purchase Hub</h1>
+        </div>
+        
+        <div className="relative">
+          <Button variant="outline" size="icon" asChild>
+            <Link href="/cart">
+              <ShoppingCart className="h-5 w-5" />
+              <span className="sr-only">Open Cart</span>
+            </Link>
+          </Button>
+          {itemCount > 0 && (
+            <Badge
+              variant="destructive"
+              className="absolute -top-2 -right-2 h-5 w-5 justify-center p-0"
+            >
+              {itemCount}
+            </Badge>
+          )}
         </div>
 
         <DropdownMenu>
