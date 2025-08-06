@@ -27,7 +27,7 @@ let products: Product[] = [
       'Warm up your living space with this beautiful handwoven wool rug. The intricate geometric pattern and rich texture add character and comfort to any room.',
     price: 350.0,
     category: 'Home Goods',
-    image: 'https://images.unsplash.com/photo-1617304523733-b16bf5839db9?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1594895483753-c28855b32066?q=80&w=1974&auto=format&fit=crop',
     seller: 'Weaver & Loom',
     keyFeatures: '100% natural wool, Handwoven by artisans, Durable and soft',
   },
