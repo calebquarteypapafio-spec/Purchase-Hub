@@ -13,6 +13,7 @@ import {
   SidebarFooter,
 } from '@/components/ui/sidebar';
 import ActivityFeed from '../activity-feed';
+import Logo from '../logo';
 
 interface AppSidebarProps {
   isMobile?: boolean;
@@ -23,7 +24,7 @@ export default function AppSidebar({ isMobile = false }: AppSidebarProps) {
     <>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-          <ShoppingBag className="h-6 w-6" />
+          <Logo className="h-6 w-6" />
           <span className="text-lg font-headline font-semibold">
             Purchase Hub
           </span>

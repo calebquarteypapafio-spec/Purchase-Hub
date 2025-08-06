@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ShoppingBag } from 'lucide-react';
+import Logo from '../logo';
 
 export default function Footer() {
   return (
@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2">
-              <ShoppingBag className="h-6 w-6" />
+              <Logo className="h-6 w-6" />
               <span className="text-lg font-headline font-semibold">
                 Purchase Hub
               </span>
