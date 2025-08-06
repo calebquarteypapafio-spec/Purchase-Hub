@@ -29,7 +29,7 @@ export default function Footer() {
           <div>
             <h3 className="font-semibold uppercase tracking-wider text-sm mb-4">About</h3>
             <ul className="space-y-2">
-              <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">About Us</Link></li>
+              <li><Link href="/about" className="text-sm text-muted-foreground hover:text-primary">About Us</Link></li>
               <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">Careers</Link></li>
               <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">Press</Link></li>
             </ul>
