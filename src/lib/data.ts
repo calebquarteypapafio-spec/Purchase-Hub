@@ -21,6 +21,16 @@ let products: Product[] = [
     keyFeatures: 'Minimalist design, High-quality ceramic, Matte finish',
   },
   {
+    id: '15',
+    name: 'Scented Soy Candle',
+    description: 'A hand-poured soy candle with a calming lavender and vanilla scent. Long-lasting burn time and comes in a stylish amber glass jar.',
+    price: 25.00,
+    category: 'Home Goods',
+    image: 'https://images.unsplash.com/photo-1614232301226-9a27b3e1a0b9?q=80&w=1974&auto=format&fit=crop',
+    seller: 'The Glow Co.',
+    keyFeatures: 'Natural soy wax, 40+ hour burn time, Essential oil fragrance'
+  },
+  {
     id: '11',
     name: 'Handwoven Wool Rug',
     description:
@@ -30,16 +40,6 @@ let products: Product[] = [
     image: 'https://images.unsplash.com/photo-1595152439213-921e1bfb7a8a?q=80&w=1974&auto=format&fit=crop',
     seller: 'Weaver & Loom',
     keyFeatures: '100% natural wool, Handwoven by artisans, Durable and soft',
-  },
-  {
-    id: '15',
-    name: 'Scented Soy Candle',
-    description: 'A hand-poured soy candle with a calming lavender and vanilla scent. Long-lasting burn time and comes in a stylish amber glass jar.',
-    price: 25.00,
-    category: 'Home Goods',
-    image: 'https://images.unsplash.com/photo-1614232301226-9a27b3e1a0b9?q=80&w=1974&auto=format&fit=crop',
-    seller: 'The Glow Co.',
-    keyFeatures: 'Natural soy wax, 40+ hour burn time, Essential oil fragrance'
   },
   // Apparel
   {
