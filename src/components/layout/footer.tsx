@@ -38,7 +38,6 @@ export default function Footer() {
             <h3 className="font-semibold uppercase tracking-wider text-sm mb-4">Support</h3>
             <ul className="space-y-2">
               <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">Contact Us</Link></li>
-              <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">FAQ</Link></li>
               <li><Link href="#" className="text-sm text-muted-foreground hover:text-primary">Shipping & Returns</Link></li>
             </ul>
           </div>
