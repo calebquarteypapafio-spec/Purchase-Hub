@@ -82,3 +82,8 @@ This project serves as a powerful starter template for a modern, full-stack e-co
 - **Authentication**: Implement a full authentication flow using a service like Firebase Authentication.
 - **State Management**: For more complex applications, a dedicated state management library like Zustand or Redux could be beneficial, although React's built-in state and context are sufficient for the current scope.
 - **Automated Testing**: Implementing a robust testing suite would improve code quality and reliability.
+
+## 7. GitHub Repository & Deployment
+
+- **GitHub Repository**: [Link to your GitHub repository]
+- **Public Deployment**: [Link to your live deployment (e.g., Firebase Hosting, Vercel, Netlify)]
