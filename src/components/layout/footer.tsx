@@ -4,7 +4,7 @@ import Logo from '../logo';
 export default function Footer() {
   return (
     <footer className="border-t bg-card text-card-foreground">
-      <div className="container mx-auto py-8 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto py-8 px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-2">

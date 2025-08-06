@@ -35,7 +35,7 @@ export default function ProductDetailPage({
   }
 
   return (
-    <div className="container mx-auto py-8">
+    <div className="mx-auto py-8">
       <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
         <div className="w-full">
             <Card className="overflow-hidden">

@@ -4,7 +4,7 @@ import Image from 'next/image';
 
 export default function AboutPage() {
   return (
-    <div className="container mx-auto py-8">
+    <div className="mx-auto py-8">
       <div className="flex flex-col items-center text-center mb-12">
         <h1 className="text-4xl font-bold mb-4 font-headline">About Purchase Hub</h1>
         <p className="max-w-3xl text-lg text-muted-foreground">

@@ -17,7 +17,7 @@ export default function CartPage() {
   );
 
   return (
-    <div className="container mx-auto py-8">
+    <div className="mx-auto py-8">
       <h1 className="text-3xl font-bold mb-6 font-headline">Your Cart</h1>
       {cartItems.length === 0 ? (
         <div className="text-center py-16">
