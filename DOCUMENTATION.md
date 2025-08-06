@@ -1,5 +1,7 @@
 # Technical Documentation
 
+This document provides a comprehensive overview of the Purchase Hub application's technical details.
+
 ## 1. System Architecture
 
 The application is a modern web application built on a serverless, component-based architecture.
@@ -60,13 +62,27 @@ As an AI, I am unable to generate image files or screenshots. This section is a 
 
 ## 5. Testing
 
-This section is a placeholder for testing strategies and logs.
+This section outlines the testing strategy and will be updated with logs as tests are executed.
 
 - **Unit Testing**: Components and utility functions can be tested using a framework like Jest with React Testing Library.
 - **Integration Testing**: Testing the interaction between components, such as form submission and data fetching.
 - **End-to-End (E2E) Testing**: Using a tool like Cypress or Playwright to simulate user flows through the entire application.
 
-*No automated tests have been configured for this project yet.*
+### Testing Logs
+
+*No automated tests have been configured for this project yet. This section will be populated with test run results and logs once testing infrastructure is in place.*
+
+- **Date**: YYYY-MM-DD
+- **Test Suite**: Example Test Suite (e.g., Product Form Tests)
+- **Result**: PASS/FAIL
+- **Notes**: Initial test run, all tests passed successfully.
+
+---
+
+- **Date**: YYYY-MM-DD
+- **Test Suite**: Authentication Flow
+- **Result**: FAIL
+- **Notes**: Login test failed due to an issue with password validation. See bug report #123.
 
 ## 6. Project Reflections
 
