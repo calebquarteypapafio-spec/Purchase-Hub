@@ -24,6 +24,11 @@ export default function RegisterForm() {
     const email = formData.get('email') as string;
     const password = formData.get('password') as string;
 
+    if (!email.toLowerCase().endsWith('@gmail.com')) {
+      setError('Please provide a valid Gmail address.');
+      return;
+    }
+
     const result = register({ name, email, password });
 
     if (result.success) {
@@ -63,6 +68,7 @@ export default function RegisterForm() {
             type="email"
             autoComplete="email"
             required
+            placeholder="user@gmail.com"
           />
         </div>
       </div>
