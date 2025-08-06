@@ -367,3 +367,5 @@ export const deleteProduct = (id: string) => {
   }
   return { success: false, message: "Product not found." };
 };
+
+    
