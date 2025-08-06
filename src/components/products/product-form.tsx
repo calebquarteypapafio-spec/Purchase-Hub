@@ -10,8 +10,6 @@ import { Label } from '@/components/ui/label';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { addProduct, updateProduct } from '@/lib/data';
-import { generateDescriptionAction } from '@/lib/actions';
-import { Sparkles } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 interface ProductFormProps {
@@ -23,7 +21,7 @@ type FormData = Omit<Product, 'id' | 'seller' | 'image'>;
 export default function ProductForm({ product }: ProductFormProps) {
   const router = useRouter();
   const { toast } = useToast();
-  const { register, handleSubmit, control, watch, setValue, formState: { errors } } = useForm<FormData>({
+  const { register, handleSubmit, control, formState: { errors } } = useForm<FormData>({
     defaultValues: {
       name: product?.name || '',
       category: product?.category || '',
@@ -32,7 +30,6 @@ export default function ProductForm({ product }: ProductFormProps) {
       description: product?.description || '',
     },
   });
-  const [isGenerating, setIsGenerating] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const onSubmit = (data: FormData) => {
@@ -57,39 +54,6 @@ export default function ProductForm({ product }: ProductFormProps) {
     router.push('/dashboard');
     router.refresh();
   };
-
-  const handleGenerateDescription = async () => {
-    setIsGenerating(true);
-    const formData = watch();
-    try {
-      const result = await generateDescriptionAction({
-        productName: formData.name,
-        category: formData.category,
-        keyFeatures: formData.keyFeatures,
-        targetAudience: 'General Audience', // This can be a form field
-      });
-
-      if (result.description) {
-        setValue('description', result.description);
-        toast({
-            title: "Description Generated!",
-            description: "The AI-powered description has been added.",
-        })
-      } else {
-        throw new Error("Failed to get description")
-      }
-    } catch (error) {
-      console.error(error);
-      toast({
-        variant: "destructive",
-        title: "Generation Failed",
-        description: "Could not generate a description. Please try again.",
-      });
-    } finally {
-      setIsGenerating(false);
-    }
-  };
-
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-8 mt-6">
@@ -149,10 +113,6 @@ export default function ProductForm({ product }: ProductFormProps) {
           <div className="space-y-2">
             <div className="flex justify-between items-center">
                 <Label htmlFor="description">Product Description</Label>
-                <Button type="button" variant="ghost" size="sm" onClick={handleGenerateDescription} disabled={isGenerating}>
-                    <Sparkles className={`mr-2 h-4 w-4 ${isGenerating ? 'animate-spin' : ''}`} />
-                    {isGenerating ? 'Generating...' : 'Generate with AI'}
-                </Button>
             </div>
             <Textarea
               id="description"
