@@ -86,3 +86,31 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  header, footer, .sidebar-wrapper, .print-hide {
+    display: none !important;
+  }
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .printable-area {
+    margin: 2rem;
+  }
+  .page-break {
+    page-break-before: always;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  .no-print-styles {
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
