@@ -33,42 +33,6 @@ export default function AboutPage() {
             />
         </div>
       </div>
-
-      <Card>
-        <CardHeader className="text-center">
-          <CardTitle className="font-headline text-3xl">Meet the Team</CardTitle>
-          <p className="text-muted-foreground">The people behind the platform.</p>
-        </CardHeader>
-        <CardContent className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 pt-4">
-          <div className="flex flex-col items-center text-center">
-            <Avatar className="w-24 h-24 mb-4">
-              <AvatarImage src="https://placehold.co/100x100.png" data-ai-hint="person portrait" />
-              <AvatarFallback>JD</AvatarFallback>
-            </Avatar>
-            <h3 className="text-xl font-semibold">Jane Doe</h3>
-            <p className="text-primary">Founder & CEO</p>
-            <p className="text-sm text-muted-foreground mt-2">Jane is the visionary behind Purchase Hub, driven by a passion for supporting small businesses.</p>
-          </div>
-          <div className="flex flex-col items-center text-center">
-            <Avatar className="w-24 h-24 mb-4">
-              <AvatarImage src="https://placehold.co/100x100.png" data-ai-hint="person smiling" />
-              <AvatarFallback>JS</AvatarFallback>
-            </Avatar>
-            <h3 className="text-xl font-semibold">John Smith</h3>
-            <p className="text-primary">Head of Technology</p>
-            <p className="text-sm text-muted-foreground mt-2">John leads the technical team, ensuring the platform is secure, scalable, and user-friendly.</p>
-          </div>
-           <div className="flex flex-col items-center text-center">
-            <Avatar className="w-24 h-24 mb-4">
-              <AvatarImage src="https://placehold.co/100x100.png" data-ai-hint="woman professional" />
-              <AvatarFallback>AS</AvatarFallback>
-            </Avatar>
-            <h3 className="text-xl font-semibold">Alex Smith</h3>
-            <p className="text-primary">Head of Community</p>
-            <p className="text-sm text-muted-foreground mt-2">Alex is dedicated to building a supportive and engaging community for our sellers and buyers.</p>
-          </div>
-        </CardContent>
-      </Card>
     </div>
   );
 }
