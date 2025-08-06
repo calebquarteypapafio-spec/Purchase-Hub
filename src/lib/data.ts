@@ -89,6 +89,36 @@ let products: Product[] = [
     seller: 'Cozy Living',
     keyFeatures: '100% merino wool, Ultra-soft texture, Large size',
   },
+  {
+    id: '9',
+    name: '4K Camera Drone',
+    description: 'Capture stunning aerial footage with this 4K camera drone. Easy to fly with intelligent flight modes and a 30-minute flight time.',
+    price: 499.99,
+    category: 'Electronics',
+    image: 'https://placehold.co/608/408.png',
+    seller: 'AeroTech',
+    keyFeatures: '4K video, 30-min flight time, GPS-assisted flight',
+  },
+  {
+    id: '10',
+    name: 'Smart Home Speaker',
+    description: 'A voice-controlled smart speaker with a rich, room-filling sound. Ask it questions, play music, and control your smart home devices.',
+    price: 89.00,
+    category: 'Electronics',
+    image: 'https://placehold.co/609/409.png',
+    seller: 'ConnectHome',
+    keyFeatures: 'Voice assistant, 360-degree sound, Smart home integration',
+  },
+  {
+    id: '11',
+    name: 'Portable Projector',
+    description: 'Turn any wall into a movie screen with this compact and portable projector. Supports 1080p resolution and has built-in speakers for a complete cinematic experience on the go.',
+    price: 250.00,
+    category: 'Electronics',
+    image: 'https://placehold.co/610/410.png',
+    seller: 'ViewMagic',
+    keyFeatures: '1080p resolution, Built-in speakers, 150-inch display',
+  },
 ];
 
 // READ all
