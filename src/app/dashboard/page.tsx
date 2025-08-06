@@ -9,19 +9,19 @@ import {
   TableHeader,
   TableRow,
 } from '@/components/ui/table';
-import { MoreHorizontal, PlusCircle } from 'lucide-react';
+import { PlusCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuLabel,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
 import Image from 'next/image';
+import ProductActions from '@/components/products/product-actions';
+import { getCurrentUser } from '@/lib/auth';
+import { redirect } from 'next/navigation';
 
 export default function DashboardPage() {
-  const products = getProducts();
+  const user = getCurrentUser();
+  if (!user) {
+    redirect('/login');
+  }
+  const products = getProducts().filter((p) => p.seller === user.name);
 
   return (
     <div className="flex flex-col gap-8">
@@ -58,6 +58,13 @@ export default function DashboardPage() {
             </TableRow>
           </TableHeader>
           <TableBody>
+            {products.length === 0 && (
+                <TableRow>
+                    <TableCell colSpan={5} className="h-24 text-center">
+                        No products found. <Link href="/dashboard/add" className="text-primary underline">Add your first product</Link>!
+                    </TableCell>
+                </TableRow>
+            )}
             {products.map((product) => (
               <TableRow key={product.id}>
                 <TableCell className="hidden sm:table-cell">
@@ -78,21 +85,7 @@ export default function DashboardPage() {
                   GH₵{product.price.toFixed(2)}
                 </TableCell>
                 <TableCell>
-                  <DropdownMenu>
-                    <DropdownMenuTrigger asChild>
-                      <Button aria-haspopup="true" size="icon" variant="ghost">
-                        <MoreHorizontal className="h-4 w-4" />
-                        <span className="sr-only">Toggle menu</span>
-                      </Button>
-                    </DropdownMenuTrigger>
-                    <DropdownMenuContent align="end">
-                      <DropdownMenuLabel>Actions</DropdownMenuLabel>
-                       <DropdownMenuItem asChild>
-                          <Link href={`/dashboard/edit/${product.id}`}>Edit</Link>
-                        </DropdownMenuItem>
-                      <DropdownMenuItem className="text-red-600">Delete</DropdownMenuItem>
-                    </DropdownMenuContent>
-                  </DropdownMenu>
+                    <ProductActions productId={product.id} />
                 </TableCell>
               </TableRow>
             ))}

@@ -6,6 +6,7 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 import { CartProvider } from '@/context/cart-context';
+import { AuthProvider } from '@/context/auth-context';
 
 export const metadata: Metadata = {
   title: 'Purchase Hub',
@@ -36,18 +37,20 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body antialiased">
-        <CartProvider>
-          <SidebarProvider>
-            <div className="flex min-h-screen w-full">
-              <AppSidebar />
-              <div className="flex flex-1 flex-col">
-                <Header />
-                <main className="flex-1 p-4 sm:p-6 lg:p-8">{children}</main>
-                <Footer />
+        <AuthProvider>
+          <CartProvider>
+            <SidebarProvider>
+              <div className="flex min-h-screen w-full">
+                <AppSidebar />
+                <div className="flex flex-1 flex-col">
+                  <Header />
+                  <main className="flex-1 p-4 sm:p-6 lg:p-8">{children}</main>
+                  <Footer />
+                </div>
               </div>
-            </div>
-          </SidebarProvider>
-        </CartProvider>
+            </SidebarProvider>
+          </CartProvider>
+        </AuthProvider>
         <Toaster />
       </body>
     </html>

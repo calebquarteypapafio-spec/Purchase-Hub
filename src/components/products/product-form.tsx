@@ -11,6 +11,7 @@ import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { addProduct, updateProduct } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
+import { useAuth } from '@/context/auth-context';
 
 interface ProductFormProps {
   product?: Product;
@@ -20,6 +21,7 @@ type FormData = Omit<Product, 'id' | 'seller' | 'image'>;
 
 export default function ProductForm({ product }: ProductFormProps) {
   const router = useRouter();
+  const { user } = useAuth();
   const { toast } = useToast();
   const { register, handleSubmit, control, formState: { errors } } = useForm<FormData>({
     defaultValues: {
@@ -33,11 +35,20 @@ export default function ProductForm({ product }: ProductFormProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const onSubmit = (data: FormData) => {
+    if (!user) {
+        toast({
+            title: "Authentication Error",
+            description: "You must be logged in to manage products.",
+            variant: "destructive"
+        });
+        return;
+    }
+
     setIsSubmitting(true);
     const productData = {
       ...data,
-      seller: 'Current User', // Mock seller
-      image: product?.image || 'https://placehold.co/600x400.png',
+      seller: user.name,
+      image: product?.image || 'https://placehold.co/600x400/EEE/31343C.png',
     };
 
     if (product) {

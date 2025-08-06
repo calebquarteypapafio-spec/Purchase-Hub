@@ -170,7 +170,7 @@ export const addProduct = (productData: Omit<Product, 'id'>) => {
 };
 
 // UPDATE
-export const updateProduct = (id: string, productData: Partial<Product>) => {
+export const updateProduct = (id: string, productData: Partial<Omit<Product, 'id'>>) => {
   let updatedProduct: Product | undefined;
   products = products.map((p) => {
     if (p.id === id) {
@@ -189,5 +189,5 @@ export const deleteProduct = (id: string) => {
     products = products.filter((p) => p.id !== id);
     return { success: true };
   }
-  return { success: false };
+  return { success: false, message: "Product not found." };
 };

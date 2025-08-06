@@ -16,3 +16,9 @@ export type Activity = {
   status: 'shipped' | 'delivered' | 'processing' | 'cancelled';
   timestamp: string;
 };
+
+export type User = {
+    id: string;
+    name: string;
+    email: string;
+}
