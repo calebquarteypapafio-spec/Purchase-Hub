@@ -138,38 +138,6 @@ let products: Product[] = [
     seller: 'Literary Finds',
     keyFeatures: 'Paperback, Diverse genres, Critically acclaimed'
   },
-  // Stationery
-  {
-    id: '6',
-    name: 'Premium Leather Journal',
-    description:
-      'A beautiful journal for your thoughts, dreams, and plans. Bound in genuine leather with high-quality, acid-free paper that is a joy to write on.',
-    price: 40.0,
-    category: 'Stationery',
-    image: 'https://images.unsplash.com/photo-1516414447565-7146e402585b?q=80&w=2070&auto=format&fit=crop',
-    seller: 'The Paperie',
-    keyFeatures: 'Genuine leather cover, 200 lined pages, Lay-flat binding',
-  },
-  {
-    id: '23',
-    name: 'Fountain Pen',
-    description: 'Experience the joy of writing with a classic fountain pen. Features a smooth-writing nib and a comfortable grip. Comes with a bottle of black ink.',
-    price: 55.00,
-    category: 'Stationery',
-    image: 'https://images.unsplash.com/photo-1586074299923-5d6e2af3f883?q=80&w=1974&auto=format&fit=crop',
-    seller: 'The Writing Desk',
-    keyFeatures: 'Stainless steel nib, Refillable converter, Balanced weight'
-  },
-  {
-    id: '24',
-    name: 'Wax Seal Stamp Kit',
-    description: 'Add a touch of vintage elegance to your letters and crafts with this wax seal kit. Includes a brass stamp, handle, and three sticks of sealing wax.',
-    price: 35.00,
-    category: 'Stationery',
-    image: 'https://images.unsplash.com/photo-1621511252103-faa991a0c7c3?q=80&w=2070&auto=format&fit=crop',
-    seller: 'The Paperie',
-    keyFeatures: 'Customizable stamp, Includes wax beads, Perfect for invitations'
-  },
   // Furniture
   {
     id: '7',
