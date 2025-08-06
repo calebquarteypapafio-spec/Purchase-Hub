@@ -37,7 +37,7 @@ let products: Product[] = [
       'Warm up your living space with this beautiful handwoven wool rug. The intricate geometric pattern and rich texture add character and comfort to any room.',
     price: 350.0,
     category: 'Home Goods',
-    image: 'https://images.unsplash.com/photo-1622372738946-62e025315346?q=80&w=2070&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1618220252344-8ec9162448b1?q=80&w=2127&auto=format&fit=crop',
     seller: 'Weaver & Loom',
     keyFeatures: '100% natural wool, Handwoven by artisans, Durable and soft',
   },
@@ -69,7 +69,7 @@ let products: Product[] = [
     description: 'A timeless denim jacket that adds a cool, casual layer to any outfit. Made from durable denim with a slightly worn-in look.',
     price: 110.00,
     category: 'Apparel',
-    image: 'https://images.unsplash.com/photo-1551232864-3f0890e58e3b?q=80&w=1974&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?q=80&w=2074&auto=format&fit=crop',
     seller: 'Urban Threads',
     keyFeatures: 'Durable cotton denim, Classic styling, Metal button closure'
   },
@@ -204,6 +204,127 @@ let products: Product[] = [
     seller: 'Everyday Carry',
     keyFeatures: 'Heavy-duty canvas, Interior pocket, Comfortable straps'
   },
+  // New Products
+  {
+    id: '29',
+    name: 'Linen Sheet Set',
+    description: 'Experience ultimate comfort with this 100% pure linen sheet set. Breathable, durable, and gets softer with every wash. Includes a flat sheet, fitted sheet, and two pillowcases.',
+    price: 220.00,
+    category: 'Home Goods',
+    image: 'https://images.unsplash.com/photo-1606046456235-e162a47a2538?q=80&w=2070&auto=format&fit=crop',
+    seller: 'CasaDecor',
+    keyFeatures: '100% pure linen, Breathable and hypoallergenic, Oeko-Tex certified'
+  },
+  {
+    id: '30',
+    name: 'Acacia Wood Cutting Board',
+    description: 'A beautiful and functional cutting board made from durable acacia wood. Its natural grain makes it a stunning serving platter as well.',
+    price: 48.00,
+    category: 'Home Goods',
+    image: 'https://images.unsplash.com/photo-1551189033-b1a45a943769?q=80&w=2070&auto=format&fit=crop',
+    seller: 'KitchenWares',
+    keyFeatures: 'Durable acacia wood, Reversible design, Juice groove'
+  },
+  {
+    id: '31',
+    name: 'Chunky Wool Beanie',
+    description: 'Stay warm and stylish with this chunky knit beanie. Made from a soft and cozy merino wool blend.',
+    price: 35.00,
+    category: 'Apparel',
+    image: 'https://images.unsplash.com/photo-1598104428459-a0447a1c3b8a?q=80&w=1974&auto=format&fit=crop',
+    seller: 'Basics Co.',
+    keyFeatures: 'Merino wool blend, Chunky knit design, Cuffed brim'
+  },
+  {
+    id: '32',
+    name: 'Leather Ankle Boots',
+    description: 'Versatile and chic, these leather ankle boots are a must-have for any wardrobe. Features a comfortable block heel and side zipper.',
+    price: 150.00,
+    category: 'Apparel',
+    image: 'https://images.unsplash.com/photo-1603579329482-3e4b7b3b9b0e?q=80&w=1974&auto=format&fit=crop',
+    seller: 'Urban Threads',
+    keyFeatures: 'Genuine leather, 2-inch block heel, Side-zip closure'
+  },
+  {
+    id: '33',
+    name: 'Noise-Cancelling Headphones',
+    description: 'Immerse yourself in sound with these high-fidelity noise-cancelling headphones. Over-ear design for maximum comfort and up to 30 hours of playtime.',
+    price: 299.00,
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=2070&auto=format&fit=crop',
+    seller: 'SoundWave',
+    keyFeatures: 'Active Noise Cancellation, 30-hour battery, Bluetooth 5.0'
+  },
+  {
+    id: '34',
+    name: 'Smartwatch Fitness Tracker',
+    description: 'Track your fitness, receive notifications, and more with this sleek smartwatch. Features a vibrant AMOLED display and multiple sport modes.',
+    price: 180.00,
+    category: 'Electronics',
+    image: 'https://images.unsplash.com/photo-1544117519-31a4b7192273?q=80&w=2070&auto=format&fit=crop',
+    seller: 'PowerUp',
+    keyFeatures: 'Heart rate monitoring, GPS tracking, Water-resistant'
+  },
+  {
+    id: '35',
+    name: 'Velvet Accent Chair',
+    description: 'Add a pop of color and luxury to your living space with this plush velvet accent chair. Features a modern design with gold-finished metal legs.',
+    price: 320.00,
+    category: 'Furniture',
+    image: 'https://images.unsplash.com/photo-1594013589498-698144a7d353?q=80&w=1974&auto=format&fit=crop',
+    seller: 'Retro Living',
+    keyFeatures: 'Plush velvet upholstery, High-density foam cushion, Gold metal legs'
+  },
+  {
+    id: '36',
+    name: 'Industrial Coffee Table',
+    description: 'A rustic yet modern coffee table combining a solid mango wood top with a sturdy iron frame. A perfect centerpiece for your living room.',
+    price: 400.00,
+    category: 'Furniture',
+    image: 'https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?q=80&w=2070&auto=format&fit=crop',
+    seller: 'Oak & Co.',
+    keyFeatures: 'Solid mango wood top, Powder-coated iron frame, Lower shelf for storage'
+  },
+  {
+    id: '37',
+    name: 'Artisanal Wildflower Honey',
+    description: 'Pure, raw, and unfiltered wildflower honey sourced from local apiaries. A truly natural sweetener with a complex, floral taste.',
+    price: 18.00,
+    category: 'Food & Drink',
+    image: 'https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?q=80&w=1974&auto=format&fit=crop',
+    seller: 'The Bee Keeper',
+    keyFeatures: 'Raw & Unfiltered, Sourced from local bees, 12oz glass jar'
+  },
+  {
+    id: '38',
+    name: 'Small-Batch Habanero Hot Sauce',
+    description: 'A fiery and flavorful hot sauce made with fresh habanero peppers, carrots, and a blend of spices. Perfect for adding a kick to any meal.',
+    price: 15.00,
+    category: 'Food & Drink',
+    image: 'https://images.unsplash.com/photo-1625242940250-44e05452a8e7?q=80&w=1974&auto=format&fit=crop',
+    seller: 'Fiery Foods',
+    keyFeatures: 'Small-batch production, All-natural ingredients, Medium-high heat'
+  },
+  {
+    id: '39',
+    name: 'Durable Canvas Backpack',
+    description: 'A versatile and rugged backpack made from waxed canvas and full-grain leather details. Features a padded laptop sleeve and multiple pockets for organization.',
+    price: 130.00,
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1553062407-98eeb68c6a62?q=80&w=1974&auto=format&fit=crop',
+    seller: 'Everyday Carry',
+    keyFeatures: 'Waxed canvas body, Leather accents, Padded 15-inch laptop sleeve'
+  },
+  {
+    id: '40',
+    name: 'Classic Polarized Sunglasses',
+    description: 'Protect your eyes in style with these timeless sunglasses. Featuring polarized lenses to reduce glare and 100% UV protection.',
+    price: 85.00,
+    category: 'Accessories',
+    image: 'https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=2070&auto=format&fit=crop',
+    seller: 'Elegance Defined',
+    keyFeatures: 'Polarized lenses, 100% UV400 protection, Lightweight frame'
+  }
 ];
 
 // READ all
