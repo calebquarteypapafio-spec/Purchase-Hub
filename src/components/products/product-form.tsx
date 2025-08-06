@@ -46,13 +46,10 @@ export default function ProductForm({ product }: ProductFormProps) {
 
     setIsSubmitting(true);
     
-    // Create a seed for picsum from the product name
-    const imageSeed = data.name.split(" ").join("").toLowerCase();
-
     const productData = {
       ...data,
       seller: user.name,
-      image: product?.image || `https://picsum.photos/seed/${imageSeed}/600/400`,
+      image: product?.image || `https://placehold.co/600x400.png`,
     };
 
     if (product) {
