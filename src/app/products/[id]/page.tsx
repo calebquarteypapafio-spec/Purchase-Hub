@@ -10,12 +10,14 @@ import Link from 'next/link';
 import { Card, CardContent } from '@/components/ui/card';
 import { useCart } from '@/context/cart-context';
 import { useToast } from '@/hooks/use-toast';
+import React from 'react';
 
 export default function ProductDetailPage({
-  params,
+  params: paramsPromise,
 }: {
-  params: { id: string };
+  params: Promise<{ id: string }>;
 }) {
+  const params = React.use(paramsPromise);
   const product = getProductById(params.id);
   const { addToCart } = useCart();
   const { toast } = useToast();
