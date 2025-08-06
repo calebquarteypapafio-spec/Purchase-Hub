@@ -106,38 +106,6 @@ let products: Product[] = [
     seller: 'PowerUp',
     keyFeatures: 'Fast charging capable, Qi-certified, Minimalist design'
   },
-  // Books
-  {
-    id: '4',
-    name: 'The Art of Stillness',
-    description:
-      'A compelling book that explores the unexpected adventure of staying put. This is a must-read for anyone looking to find peace and perspective in a constantly moving world.',
-    price: 18.5,
-    category: 'Books',
-    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=1974&auto=format&fit=crop',
-    seller: 'Page Turners',
-    keyFeatures: 'Hardcover edition, Thought-provoking content, Bestseller',
-  },
-  {
-    id: '19',
-    name: 'Sourdough Baking Guide',
-    description: 'A comprehensive guide to baking delicious sourdough bread at home. Includes step-by-step instructions, recipes, and troubleshooting tips.',
-    price: 24.99,
-    category: 'Books',
-    image: 'https://images.unsplash.com/photo-1593452449822-a581d8985d82?q=80&w=1974&auto=format&fit=crop',
-    seller: 'The Book Nook',
-    keyFeatures: 'Beginner-friendly, Beautiful photography, 10+ recipes'
-  },
-  {
-    id: '20',
-    name: 'A Collection of Short Stories',
-    description: 'A curated collection of captivating short stories from award-winning authors. A perfect companion for a quiet afternoon.',
-    price: 16.00,
-    category: 'Books',
-    image: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2106&auto=format&fit=crop',
-    seller: 'Literary Finds',
-    keyFeatures: 'Paperback, Diverse genres, Critically acclaimed'
-  },
   // Furniture
   {
     id: '7',
@@ -235,38 +203,6 @@ let products: Product[] = [
     image: 'https://images.unsplash.com/photo-1544441893-675d73b31985?q=80&w=2070&auto=format&fit=crop',
     seller: 'Everyday Carry',
     keyFeatures: 'Heavy-duty canvas, Interior pocket, Comfortable straps'
-  },
-  // Gardening
-  {
-    id: '10',
-    name: 'Desktop Bonsai Tree Kit',
-    description:
-      'Bring tranquility to your desk or home with this all-in-one bonsai tree kit. It includes everything you need to grow and cultivate your own miniature tree, a perfect hobby for mindfulness.',
-    price: 38.0,
-    category: 'Gardening',
-    image: 'https://images.unsplash.com/photo-1579222784039-4ab5a1b3f81e?q=80&w=1974&auto=format&fit=crop',
-    seller: 'Zen Garden',
-    keyFeatures: 'Complete starter kit, Japanese Juniper seeds, Ceramic pot included',
-  },
-  {
-    id: '29',
-    name: 'Indoor Herb Garden Kit',
-    description: 'Grow your own fresh herbs right on your windowsill. This kit includes everything you need to start an indoor herb garden, including seeds for basil, mint, and parsley.',
-    price: 34.00,
-    category: 'Gardening',
-    image: 'https://images.unsplash.com/photo-1592205973038-4e893952a208?q=80&w=2012&auto=format&fit=crop',
-    seller: 'Green Thumb',
-    keyFeatures: 'Self-watering pots, Organic seeds, Compact size'
-  },
-  {
-    id: '30',
-    name: 'Gardening Tool Set',
-    description: 'A high-quality three-piece gardening tool set, including a trowel, transplanter, and cultivator. Made with durable stainless steel and comfortable wooden handles.',
-    price: 48.00,
-    category: 'Gardening',
-    image: 'https://images.unsplash.com/photo-1554988363-24b5453323a7?q=80&w=2070&auto=format&fit=crop',
-    seller: 'Garden Gear',
-    keyFeatures: 'Stainless steel heads, Ergonomic wood handles, Rust-resistant'
   },
 ];
 
