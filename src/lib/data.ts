@@ -37,7 +37,7 @@ let products: Product[] = [
       'Warm up your living space with this beautiful handwoven wool rug. The intricate geometric pattern and rich texture add character and comfort to any room.',
     price: 350.0,
     category: 'Home Goods',
-    image: 'https://images.unsplash.com/photo-1595152439213-921e1bfb7a8a?q=80&w=1974&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1622372738946-62e025315346?q=80&w=2070&auto=format&fit=crop',
     seller: 'Weaver & Loom',
     keyFeatures: '100% natural wool, Handwoven by artisans, Durable and soft',
   },
@@ -69,7 +69,7 @@ let products: Product[] = [
     description: 'A timeless denim jacket that adds a cool, casual layer to any outfit. Made from durable denim with a slightly worn-in look.',
     price: 110.00,
     category: 'Apparel',
-    image: 'https://images.unsplash.com/photo-1596536232142-373a2133469a?q=80&w=1974&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1551232864-3f0890e58e3b?q=80&w=1974&auto=format&fit=crop',
     seller: 'Urban Threads',
     keyFeatures: 'Durable cotton denim, Classic styling, Metal button closure'
   },
