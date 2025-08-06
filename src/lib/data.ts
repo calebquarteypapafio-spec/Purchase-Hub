@@ -1,5 +1,11 @@
 import type { Product } from '@/types';
 
+//
+// To use your own product images, replace the `image` URLs below.
+//
+// For example, you can add your images to the `public/` folder
+// and then reference them like this: `image: '/your-image-name.jpg'`
+//
 let products: Product[] = [
   {
     id: '1',
