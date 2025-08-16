@@ -123,16 +123,16 @@ export default function FinalReportPage() {
             <p>This section displays a representative image of the application's aesthetic.</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="relative aspect-video w-full">
-                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 1" layout="fill" className="object-cover rounded-lg"/>
+                    <Image src="https://placehold.co/1280x720.png" alt="UI Screenshot 1" layout="fill" className="object-cover rounded-lg"/>
                 </div>
                  <div className="relative aspect-video w-full">
-                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 2" layout="fill" className="object-cover rounded-lg"/>
+                    <Image src="https://placehold.co/1280x720.png" alt="UI Screenshot 2" layout="fill" className="object-cover rounded-lg"/>
                 </div>
                  <div className="relative aspect-video w-full">
-                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 3" layout="fill" className="object-cover rounded-lg"/>
+                    <Image src="https://placehold.co/1280x720.png" alt="UI Screenshot 3" layout="fill" className="object-cover rounded-lg"/>
                 </div>
                  <div className="relative aspect-video w-full">
-                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 4" layout="fill" className="object-cover rounded-lg"/>
+                    <Image src="https://placehold.co/1280x720.png" alt="UI Screenshot 4" layout="fill" className="object-cover rounded-lg"/>
                 </div>
             </div>
           </ReportSection>
