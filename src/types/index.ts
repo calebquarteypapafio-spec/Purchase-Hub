@@ -1,10 +1,11 @@
+
 export type Product = {
   id: string;
   name: string;
   description: string;
   price: number;
   category: string;
-  image: string;
+  image: string; // Can be a URL or a Base64 Data URI
   seller: string;
   keyFeatures: string;
 };

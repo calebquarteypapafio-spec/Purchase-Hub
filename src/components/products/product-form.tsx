@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from 'react';
@@ -12,27 +13,45 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { addProduct, updateProduct } from '@/lib/data';
 import { useToast } from '@/hooks/use-toast';
 import { useAuth } from '@/context/auth-context';
+import Image from 'next/image';
+import { UploadCloud } from 'lucide-react';
 
 interface ProductFormProps {
   product?: Product;
 }
 
-type FormData = Omit<Product, 'id' | 'seller' | 'image'>;
+type FormData = Omit<Product, 'id' | 'seller'>;
 
 export default function ProductForm({ product }: ProductFormProps) {
   const router = useRouter();
   const { user } = useAuth();
   const { toast } = useToast();
-  const { register, handleSubmit, control, formState: { errors } } = useForm<FormData>({
+  const { register, handleSubmit, control, setValue, formState: { errors } } = useForm<FormData>({
     defaultValues: {
       name: product?.name || '',
       category: product?.category || '',
       price: product?.price || 0,
       keyFeatures: product?.keyFeatures || '',
       description: product?.description || '',
+      image: product?.image || '',
     },
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [imagePreview, setImagePreview] = useState<string | null>(product?.image || null);
+
+  const handleImageChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const file = event.target.files?.[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onloadend = () => {
+        const dataUri = reader.result as string;
+        setImagePreview(dataUri);
+        setValue('image', dataUri);
+      };
+      reader.readAsDataURL(file);
+    }
+  };
+
 
   const onSubmit = (data: FormData) => {
     if (!user) {
@@ -49,7 +68,7 @@ export default function ProductForm({ product }: ProductFormProps) {
     const productData = {
       ...data,
       seller: user.name,
-      image: product?.image || `https://placehold.co/600x400.png`,
+      image: data.image || `https://placehold.co/600x400.png`,
     };
 
     if (product) {
@@ -69,6 +88,31 @@ export default function ProductForm({ product }: ProductFormProps) {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} className="space-y-8 mt-6">
+       <Card>
+        <CardHeader>
+            <CardTitle className="font-headline">Product Image</CardTitle>
+            <CardDescription>Upload a high-quality image for your product.</CardDescription>
+        </CardHeader>
+        <CardContent>
+            <div className="grid gap-4">
+                <div className="w-full aspect-video rounded-md border-2 border-dashed border-muted-foreground/30 flex items-center justify-center relative overflow-hidden">
+                    {imagePreview ? (
+                        <Image src={imagePreview} alt="Product preview" layout="fill" className="object-cover" />
+                    ) : (
+                        <div className="text-center text-muted-foreground">
+                            <UploadCloud className="mx-auto h-12 w-12" />
+                            <p>Image Preview</p>
+                        </div>
+                    )}
+                </div>
+                 <div className="space-y-2">
+                    <Label htmlFor="image-upload">Upload Image</Label>
+                    <Input id="image-upload" type="file" accept="image/*" onChange={handleImageChange} />
+                </div>
+            </div>
+        </CardContent>
+      </Card>
+
       <Card>
         <CardHeader>
           <CardTitle className="font-headline">Product Details</CardTitle>
