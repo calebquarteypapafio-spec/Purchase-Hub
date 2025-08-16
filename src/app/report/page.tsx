@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Separator } from '@/components/ui/separator';
 import { Printer } from 'lucide-react';
 import Logo from '@/components/logo';
+import Image from 'next/image';
 
 const ReportSection = ({ title, children }: { title: string; children: React.ReactNode }) => (
   <section className="mb-8">
@@ -119,12 +120,20 @@ export default function FinalReportPage() {
           </ReportSection>
 
           <ReportSection title="4. UI Screenshots">
-            <p>As an AI, I am unable to generate image files or screenshots. This section is a placeholder for where actual screenshots of the application would be placed.</p>
+            <p>This section displays a representative image of the application's aesthetic.</p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="border rounded-lg p-4 text-center text-muted-foreground">Placeholder for Home Page Screenshot</div>
-              <div className="border rounded-lg p-4 text-center text-muted-foreground">Placeholder for Product Detail Page</div>
-              <div className="border rounded-lg p-4 text-center text-muted-foreground">Placeholder for Dashboard Screenshot</div>
-              <div className="border rounded-lg p-4 text-center text-muted-foreground">Placeholder for Add/Edit Product Form</div>
+                <div className="relative aspect-video w-full">
+                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 1" layout="fill" className="object-cover rounded-lg"/>
+                </div>
+                 <div className="relative aspect-video w-full">
+                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 2" layout="fill" className="object-cover rounded-lg"/>
+                </div>
+                 <div className="relative aspect-video w-full">
+                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 3" layout="fill" className="object-cover rounded-lg"/>
+                </div>
+                 <div className="relative aspect-video w-full">
+                    <Image src="https://storage.googleapis.com/maker-studio-project-files-prod/v1/5c6b9856-f6c6-43b0-9071-7f4153c3a968/c1b26806-61b6-4554-9467-ad5459345c26.png" alt="UI Screenshot 4" layout="fill" className="object-cover rounded-lg"/>
+                </div>
             </div>
           </ReportSection>
             
