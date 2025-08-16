@@ -1,3 +1,6 @@
+
+'use client';
+
 import Link from 'next/link';
 import { getProducts } from '@/lib/data';
 import { Button } from '@/components/ui/button';
@@ -13,14 +16,24 @@ import { PlusCircle } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import Image from 'next/image';
 import ProductActions from '@/components/products/product-actions';
-import { getCurrentUser } from '@/lib/auth';
+import { useAuth } from '@/context/auth-context';
 import { redirect } from 'next/navigation';
+import { useEffect } from 'react';
 
 export default function DashboardPage() {
-  const user = getCurrentUser();
+  const { user } = useAuth();
+  
+  useEffect(() => {
+    if (!user) {
+      redirect('/login');
+    }
+  }, [user]);
+
   if (!user) {
-    redirect('/login');
+    // Render a loading state or nothing while redirecting
+    return null;
   }
+
   const products = getProducts().filter((p) => p.seller === user.name);
 
   return (
